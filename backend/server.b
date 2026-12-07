@@ -1,4 +1,4 @@
-// ════════════════════════════════════════════════════════════════════
+//written  with  bantu  programming language ════════════════════════════════════════════════════════════════════
 //  ChatBantu v2 — Social Network Backend (Real-Time)
 //  ────────────────────────────────────────────────────────────────────
 //  Pure Bantu Language + Sua Framework + SQLite
